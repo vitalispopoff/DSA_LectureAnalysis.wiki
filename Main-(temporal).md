@@ -1,0 +1,20 @@
+Part 1 : Object-oriented programming
+
+Chapter 1 :
+
+1. Primitive types.
+As a basic elements of programming structure primitive types have their own respective declarations, at the same time may be declared using dedicated class wrappers in order to keep compliance with the object orienting paradigm.
+
+**Does the class wrapper declaration result in addressing primitive type objects as refference types?**
+
+* Boolean.
+* Byte.
+* Character.
+* Short.
+* Integer.
+* Float.
+* Double.
+* Long.
+
+
+ 
