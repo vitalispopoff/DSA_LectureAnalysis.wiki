@@ -7,14 +7,14 @@ As a basic elements of programming structure primitive types have their own resp
 
 **Does the class wrapper declaration result in addressing primitive type objects as refference types?**
 
-* Boolean.
-* Byte.
-* Character.
-* Short.
-* Integer.
-* Float.
-* Double.
-* Long.
+* Boolean (boolean, false, true)
+* Byte (byte)
+* Character (char, '')
+* Short (short)
+* Integer (int)
+* Float (float, f, F)
+* Double (double, d , D)
+* Long (long, l , L)
 
 
  
