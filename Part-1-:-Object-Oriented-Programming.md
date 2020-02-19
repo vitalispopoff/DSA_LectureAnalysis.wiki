@@ -1,10 +1,10 @@
-## 1. Basics
+# 1. Basics
 
 Program is a sequence of statements - the smallest executable units of code constructed with variable, declarations, and operators.
 
 These are called by their respective string representations separated by appropriate delimiters.
 
-### *Delimiters* 
+## *Delimiters* 
 As mentioned above - delimiters cut and organize the code into a sequences of internally structured statements.
 
 ```else return null;```
@@ -49,7 +49,7 @@ Finally - periods are used in referring to particular elements with regards to t
 static import java.lang.Math.PI;
 ```
 
-### Variable Declarations
+## Variable Declarations
 
 Variable must be declared before using in a program. The declaration consist of specifying both type and name.
 
@@ -79,3 +79,46 @@ Integer j = new Integer(3);
 String string = new String();
 Object object = new Object();
 ```
+
+## Primitive types
+
+# Boolean (boolean)
+
+# Byte (byte)
+
+# Short (short)
+
+# Character (char)
+
+# Integer (int)
+
+# Float (float, F, f)
+
+# Long (long, L, l)
+
+# Double (double, D, d)
+
+## Operators
+
+# Assignment
+
+# Relational
+
+# Equality
+
+# Logical
+
+# Bitwise
+
+# Shift
+
+# Ternary
+
+# Unary
+
+# Postfix
+
+# Additive
+
+# Multiplicative
+
