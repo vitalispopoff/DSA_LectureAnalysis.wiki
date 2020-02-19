@@ -1,32 +1,44 @@
 ## 1. Basics
 
+Program is a sequence of statements - the smallest executable units of code constructed with variable, declarations, and operators.
 
-
-Program is a sequence od statements - the smallest executable units of the program.
-
-Variables, declarations, operators are called by their respective string representations separated by appropriate delimiters.
+These are called by their respective string representations separated by appropriate delimiters.
 
 ### *Delimiters* 
-As mentioned above - these cut and organize the code into a structured sequence of statements.
+As mentioned above - delimiters cut and organize the code into a sequences of internally structured statements.
 
 ```else return null;```
 
-Space devides the statement into *words*, semicolon ends each statement.
+Spaces devides the statement into *words*, semicolons end each statement.
 
 ```
 if(true) return false;
 ```
 
-Brackets provide parameters for the statements
-In particular cases semicolons separate the variables provided with brackets
-```
-int a, b, c, d;
-void method(int x, int y, int z);
+Brackets provide (packs of) parameters for the statements.
+In particular cases semicolons separate the variables provided within round brackets, or maybe brackets group 
+particular packs of statements as if they were variables? Who knows...
 
+```
 for(a=0; a<1; method(a));
+int a, b, c, d=0;
+
+void method(int x, int y, int z);
+```
+Commas separate the statements as well, however they don't conclude'em.
+
+Curly brackets enclose statements into separated blocks of code, but also - in some cases - packs of data
+
+```
+static int i;
+static{ i = method();}
+int method(){return 0;} 
+
+
 ```
 
-Commas
-space, comma, semicolon, standar, square, and curly brackets. In some cases (e.g. ternary operator) another characters are used.
+
+
+square, and brackets. In some cases (e.g. ternary operator) another characters are used.
 
 ### Variable Declarations
