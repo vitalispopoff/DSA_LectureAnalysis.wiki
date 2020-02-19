@@ -20,25 +20,33 @@ In particular cases semicolons separate the variables provided within round brac
 particular packs of statements as if they were variables? Who knows...
 
 ```
-for(a=0; a<1; method(a));
 int a, b, c, d=0;
-
+for(a=0; a<1; method(a));
 void method(int x, int y, int z);
 ```
+
 Commas separate the statements as well, however they don't conclude'em.
 
-Curly brackets enclose statements into separated blocks of code, but also - in some cases - packs of data
+Curly brackets enclose statements into separated blocks of code, but also - in some cases - packs of data.
 
 ```
-static int i;
-static{ i = method();}
-int method(){return 0;} 
-
-
+int[] i = {0, 1, 2};
+{ i = method();}
+int[] method(){return {0, 2};} 
 ```
 
+Square brackets are part of the arrays declaration, and provide additional infos to work with them.
 
+Triangle brackets provide type declarations for lists, and - in some cases - classes.
 
-square, and brackets. In some cases (e.g. ternary operator) another characters are used.
+```
+List<Integer> i = new ArrayList<>();
+```
+
+Finally - periods are used in referring to particular elements with regards to their location within the source code structure (inheritance).
+
+```
+static import java.lang.Math.PI;
+```
 
 ### Variable Declarations
