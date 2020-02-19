@@ -38,7 +38,9 @@ Obviously the only recursive call is in line 4, and the whole thing may be repla
 ```
 The provided example (p.179) presents a method said to print a reverse of an input string.
 The `getChar()` method is supposed to be implemented by the user. The hook probably is in the implementation: the method would have to not only get the first char from the string, but also remove it from there. Also - if the recursive call refers to the very same string, the changes must be applied right in the object.
-This example calls for further examination.
+
+**This example calls for further examination.**
+
 Regardless: the recursion works directly with the stack - LIFO - simple queueing the string beat by beat reverses its order. The printing may be made after the sequence of recursive calls hits the border condition `(ch=='\n')`. Then the buildup of the stack caused by sequenc of the nested calls is eventually dismantled and each call concludes in print of the respective character - all in a sequence up to the first call.
 
 The non recursive version of the algorithm may look like this:
