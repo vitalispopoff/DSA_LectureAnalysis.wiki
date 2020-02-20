@@ -59,7 +59,7 @@ This one is a kind of a society of the mutual back patters, e.g. two methods ref
 #
 # 7. Nested Recursion
 
-This is to be more complicated case of nesting (?) in which the recursive call is not necessarily a distinctive step in the algorithm procedure, but also a parameter of another recursive call.
+This is to be more complicated case (?) of nesting : the recursive call is not necessarily a distinctive step in the algorithm procedure, but also a parameter of yet another recursive call.
 This leads however to madness, like in the case of the Ackerman-Peter equation (p.187):
 
 ```
@@ -69,11 +69,13 @@ This leads however to madness, like in the case of the Ackerman-Peter equation (
 4    else return ap(n - 1, ap(n, m - 1));
 5  }
 ```
-It is said that ap(4,1) returns Math.pow(2,65536) - 3. Personally not gonna test if the implementation of the algorithm is fine.
+It is said that `ap(4,1)` returns `Math.pow(2,65536) - 3`. Personally, not gonna test it whether the implementation of the algorithm is fine.
 
 #
 # 8. Excessive recursion...
 ... or rather useless - to be more precise.
+
+There have to be cases in which the recursion implementation seems easier to write and analyze, the algorithm itself is actually a bad choice.
 
 ```
 1  int Fib(int n){
@@ -89,11 +91,12 @@ This one may be used in conjunction with the Everest equation for Phi.
 
 ```
 1  int Fib(int n){
-2    Long 
-3      PHI = 1 - 2 * Math.cos(Math.PI * 0.4L),
-4      rootOfFive = Math.power(5.L, 2.L);
-5    return (int) Math.round(Math.power(PHI, (long) n) / rootOfFive);  
-6  }
+2    Long
+3      expo = (long) n; 
+4      PHI = 1 - 2 * Math.cos(Math.PI * 0.4L),
+5      rootOfFive = Math.power(5.L, 2.L);
+6    return (int) Math.round(Math.power(PHI, expo) / rootOfFive);  
+7  }
 ```
 **This one also needs confrontation in testing yet.**
 
