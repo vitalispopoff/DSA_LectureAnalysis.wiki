@@ -27,7 +27,7 @@ void method(int x, int y, int z);
 
 Commas separate the statements as well, however they don't conclude'em.
 
-Curly brackets enclose statements into separated blocks of code, but also - in some cases - packs of data.
+Curly brackets enclose statements into separated blocks of code, but also - in some cases - packs of data (e.g. arrays).
 
 ```
 int[] i = new int[2];
@@ -35,7 +35,7 @@ int[] i = new int[2];
 int[] method(){return {0, 2};} 
 ```
 
-Square brackets are part of the arrays declaration, and provide additional infos to work with them.
+Square brackets are a part of the array declaration, and provide additional infos to work with them.
 
 Triangle brackets provide type declarations for lists, and - in some cases - classes.
 
