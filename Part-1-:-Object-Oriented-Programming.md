@@ -1,4 +1,4 @@
-# 1. Basics
+# Basics
 
 Program is a sequence of statements - the smallest executable units of code constructed with variables, declarations, and operators.
 
@@ -80,46 +80,3 @@ Integer j = new Integer(3);
 String string = new String();
 Object object = new Object();
 ```
-
-## Primitive types
-
-### Boolean (boolean)
-
-### Byte (byte)
-
-### Short (short)
-
-### Character (char)
-
-### Integer (int)
-
-### Float (float, F, f)
-
-### Long (long, L, l)
-
-### Double (double, D, d)
-
-### Operators
-
-### Assignment
-
-### Relational
-
-### Equality
-
-### Logical
-
-### Bitwise
-
-### Shift
-
-### Ternary
-
-### Unary
-
-### Postfix
-
-### Additive
-
-### Multiplicative
-
