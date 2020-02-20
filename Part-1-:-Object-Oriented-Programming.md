@@ -83,43 +83,43 @@ Object object = new Object();
 
 ## Primitive types
 
-# Boolean (boolean)
+### Boolean (boolean)
 
-# Byte (byte)
+### Byte (byte)
 
-# Short (short)
+### Short (short)
 
-# Character (char)
+### Character (char)
 
-# Integer (int)
+### Integer (int)
 
-# Float (float, F, f)
+### Float (float, F, f)
 
-# Long (long, L, l)
+### Long (long, L, l)
 
-# Double (double, D, d)
+### Double (double, D, d)
 
-## Operators
+### Operators
 
-# Assignment
+### Assignment
 
-# Relational
+### Relational
 
-# Equality
+### Equality
 
-# Logical
+### Logical
 
-# Bitwise
+### Bitwise
 
-# Shift
+### Shift
 
-# Ternary
+### Ternary
 
-# Unary
+### Unary
 
-# Postfix
+### Postfix
 
-# Additive
+### Additive
 
-# Multiplicative
+### Multiplicative
 
