@@ -58,7 +58,8 @@ int i;
 ```
 The name is a string includes letters, underscores or dollar signs, and may include digits as well. It cannot begin with digits tho.
 The letters are said to be also of Unicode characters above 192 - **the language is case sensitive**.
-Prior to being used variables have to be initialized (at least the local ones).
+
+Beforu using variables have to be initialized (at least the local ones - **this calls for some test**).
 For this purpose assignment operator is used, represented by single equation sign.
 
 ```
