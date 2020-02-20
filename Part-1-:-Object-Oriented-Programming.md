@@ -1,6 +1,6 @@
 # 1. Basics
 
-Program is a sequence of statements - the smallest executable units of code constructed with variable, declarations, and operators.
+Program is a sequence of statements - the smallest executable units of code constructed with variables, declarations, and operators.
 
 These are called by their respective string representations separated by appropriate delimiters.
 
