@@ -9,13 +9,13 @@ As mentioned above - delimiters cut and organize the code into a sequences of in
 
 ```else return null;```
 
-Spaces devides the statement into *words*, semicolons end each statement.
+Spaces devide the statement into *words*, and semicolons conclude each statement.
 
 ```
 if(true) return false;
 ```
 
-Brackets provide (packs of) parameters for the statements.
+Brackets provide (packs of) parameters for the statements (e.g. methods).
 In particular cases semicolons separate the variables provided within round brackets, or maybe brackets group 
 particular packs of statements as if they were variables? Who knows...
 
