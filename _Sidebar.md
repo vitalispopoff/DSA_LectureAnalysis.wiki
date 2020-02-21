@@ -1,4 +1,4 @@
-[1. Object-Oriented Programming](https://github.com/vitalispopoff/DrozdekAnalysis/wiki/Part-1-:-Object-Oriented-Programming)
+[1. Object-Oriented Programming](https://github.com/vitalispopoff/DrozdekAnalysis/wiki/1.-Object-Oriented-Programming)
 
   * [1.1 Primitive Types](https://github.com/vitalispopoff/DrozdekAnalysis/wiki/1.1-Primitive-Types)
 
