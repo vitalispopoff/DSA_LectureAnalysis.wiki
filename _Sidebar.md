@@ -1,6 +1,7 @@
 [1. Object-Oriented Programming](https://github.com/vitalispopoff/DrozdekAnalysis/wiki/1.-Object-Oriented-Programming)
 
   * [1.1 Primitive Types](https://github.com/vitalispopoff/DrozdekAnalysis/wiki/1.1-Primitive-Types)
+  * [1.2 Operators](https://github.com/vitalispopoff/DrozdekAnalysis/wiki/1.2-Operators)
 
 [2. Complexity Analysis]
 
