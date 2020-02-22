@@ -6,6 +6,8 @@
 
 [3. Linked Lists](https://github.com/vitalispopoff/DrozdekAnalysis/wiki/3.-Linked-Lists)
 
+  * [3.6 Sparse Tables](https://github.com/vitalispopoff/DrozdekAnalysis/wiki/3.6-Sparse-Tables)
+
 [4. Stacks and Queues]
 
 [5. Recursion](https://github.com/vitalispopoff/DrozdekAnalysis/wiki/Part-5-:-Recursion)
