@@ -4,7 +4,7 @@
 
 [2. Complexity Analysis]
 
-[3. Linked Lists]
+[3. Linked Lists](https://github.com/vitalispopoff/DrozdekAnalysis/wiki/3.-Linked-Lists)
 
 [4. Stacks and Queues]
 
