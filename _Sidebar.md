@@ -12,6 +12,6 @@
 
   * [3.6 Sparse Tables](https://github.com/vitalispopoff/DrozdekAnalysis/wiki/3.6-Sparse-Tables)
 
-[4. Stacks and Queues]
+[4. Stacks and Queues](https://github.com/vitalispopoff/DrozdekAnalysis/wiki/4.-Stacks-and-queues)
 
 [5. Recursion](https://github.com/vitalispopoff/DrozdekAnalysis/wiki/Part-5-:-Recursion)
