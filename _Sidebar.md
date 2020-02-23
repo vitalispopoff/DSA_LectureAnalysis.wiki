@@ -2,7 +2,7 @@
 
   * [1.1 Primitive Types](https://github.com/vitalispopoff/DrozdekAnalysis/wiki/1.1-Primitive-Types)
   * [1.2 Operators](https://github.com/vitalispopoff/DrozdekAnalysis/wiki/1.2-Operators)
-  * [1.3]
+  * [1.3 Conditionals]
   * [1.4 Loops](https://github.com/vitalispopoff/DrozdekAnalysis/wiki/1.4-Loops)
 
 [2. Complexity Analysis]
