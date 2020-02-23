@@ -4,6 +4,7 @@
   * [1.2 Operators](https://github.com/vitalispopoff/DrozdekAnalysis/wiki/1.2-Operators)
   * [1.3 Conditionals](https://github.com/vitalispopoff/DrozdekAnalysis/wiki/1.3-Conditionals)
   * [1.4 Loops](https://github.com/vitalispopoff/DrozdekAnalysis/wiki/1.4-Loops)
+  * [1.5 Exceptions](https://github.com/vitalispopoff/DrozdekAnalysis/wiki/1.5-Exceptions)
 
 [2. Complexity Analysis]
 
