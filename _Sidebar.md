@@ -6,7 +6,7 @@
   * [1.4 Loops](https://github.com/vitalispopoff/DrozdekAnalysis/wiki/1.4-Loops)
   * [1.5 Exceptions](https://github.com/vitalispopoff/DrozdekAnalysis/wiki/1.5-Exceptions)
 
-[2. Complexity Analysis]
+[2. Complexity Analysis](https://github.com/vitalispopoff/DrozdekAnalysis/wiki/2.-Complexity-Analysis)
 
 [3. Linked Lists](https://github.com/vitalispopoff/DrozdekAnalysis/wiki/3.-Linked-Lists)
 
