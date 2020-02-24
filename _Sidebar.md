@@ -10,6 +10,7 @@
 
 [3. Linked Lists](https://github.com/vitalispopoff/DrozdekAnalysis/wiki/3.-Linked-Lists)
 
+  * [3.2 Doubly Linked Lists](https://github.com/vitalispopoff/DrozdekAnalysis/wiki/3.2-Doubly-linked-lists)
   * [3.6 Sparse Tables](https://github.com/vitalispopoff/DrozdekAnalysis/wiki/3.6-Sparse-Tables)
 
 [4. Stacks and Queues](https://github.com/vitalispopoff/DrozdekAnalysis/wiki/4.-Stacks-and-queues)
