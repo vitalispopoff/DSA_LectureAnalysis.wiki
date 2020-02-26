@@ -1,4 +1,7 @@
-# 2. Method calls and recursion implementation
+## Basics.
+
+The recursion is like a dog trying to catch its own tail: In order to give a result, the method comes down to prepare the input data and reinitialize itself feeding the new instance with the preprocessed data, than it waits for the called instance to return the result, processes it and returns to whomever the caller was.
+It is easy to ... $%^
 
 Recursion main elements:
 * recursive call : a method self-reference
