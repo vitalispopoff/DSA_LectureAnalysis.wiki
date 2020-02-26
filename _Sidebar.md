@@ -22,4 +22,8 @@
 
 [5. Recursion](https://github.com/vitalispopoff/DrozdekAnalysis/wiki/Part-5-:-Recursion)
 
+  * [5.4 Tail Recursion](https://github.com/vitalispopoff/DrozdekAnalysis/wiki/5.4-Tail-Recursion)
+  * [5.5 Non-Tail Recursion]
+  * [5.6 Indirect Recursion]
+  * [5.7 Nested Recursion]
   * [5.9 Backtracking](https://github.com/vitalispopoff/DrozdekAnalysis/wiki/5.9-Backtracking)
