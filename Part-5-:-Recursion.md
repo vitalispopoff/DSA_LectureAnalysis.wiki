@@ -31,4 +31,5 @@ There are easier ways to implement the funtion, like iteration, or adapting math
 
 The iteration implementation utilizes on ArrayList<Integer> to store consecutive elements of the sequence.
 The idea may be used to revive the recursion implementation, which would rather refer to the once calculated and stored results instead of countless repeating of the calculations.
+
 The source code: [Fibonacci](https://github.com/vitalispopoff/DrozdekAnalysis/blob/master/src/main/java/part_05/chap_07_nestedRecursion/Fibonacci.java)
