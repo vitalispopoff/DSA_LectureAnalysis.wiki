@@ -1,13 +1,15 @@
 ## Basics.
 
 The recursion is like a dog trying to catch its own tail: In order to give a result, the method comes down to prepare the input data and reinitialize itself feeding the new instance with the preprocessed data, than it waits for the called instance to return the result, processes it and returns to whomever the caller was.
-It is easy to ... $%^
+It is easy to notice, that the called instances usually have no idea of their place in a call chain. In the most basic cases (tail recursion) the processing of the transfered data is limited so much that it becomes a part of a recursive call.
+There must be however an end to the chain of the calls, so the chain of responses could begin. This is acomplished with a break condition, which usually forces returning a result of some kind, this is fed back to the calling instance and processed... The answer chain goes the other way along the call chain up until reaching the very first call of the function. The one of a kind ride it is.
 
-Recursion main elements:
-* recursive call : a method self-reference
+The main elements of the recursion algorithm:
+* input data (obviously) : it will be a point of reference (?) in a recursive call, 
+* recursive call : a method self-reference, 
 * anchor : a condition that enables the breaking from a feedback loop.
 
-## Excessive recursion...
+### Excessive recursion...
 ... or rather useless - to be more precise.
 
 There have to be cases in which the recursion implementation seems easier to write and analyze, the algorithm itself is actually a bad choice.
