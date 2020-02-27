@@ -6,7 +6,7 @@
   * [1.4 Loops](https://github.com/vitalispopoff/DrozdekAnalysis/wiki/1.1.4-Loops)
   * [1.5 Exceptions](https://github.com/vitalispopoff/DrozdekAnalysis/wiki/1.1.5-Exceptions)
   * [2.1 Encapsulation](https://github.com/vitalispopoff/DrozdekAnalysis/wiki/1.2.1-Encapsulation)
-    * [Methods and Variables in Class]
+    * [Class Elements]
     * [Generic Classes]
     * [Arrays]
   * [2.2 Abstraction]
