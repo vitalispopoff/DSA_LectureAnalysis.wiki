@@ -5,7 +5,10 @@
   * [1.3 Conditionals](https://github.com/vitalispopoff/DrozdekAnalysis/wiki/1.1.3-Conditionals)
   * [1.4 Loops](https://github.com/vitalispopoff/DrozdekAnalysis/wiki/1.1.4-Loops)
   * [1.5 Exceptions](https://github.com/vitalispopoff/DrozdekAnalysis/wiki/1.1.5-Exceptions)
-  * [2.1 Encapsulation]
+  * [2.1 Encapsulation](https://github.com/vitalispopoff/DrozdekAnalysis/wiki/1.2.1-Encapsulation)
+    * [2.1.1 Methods and Variables in Class]
+    * [2.1.2 Generic Classes]
+    * [2.1.3 Arrays]
   * [2.2 Abstraction]
   * [2.3 Inheritance]
   * [2.4 Polymorphism]
