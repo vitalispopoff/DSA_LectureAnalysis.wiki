@@ -35,3 +35,5 @@
   * [6 Indirect Recursion](https://github.com/vitalispopoff/DrozdekAnalysis/wiki/5.6-Indirect-Recursion)
   * [7 Nested Recursion](https://github.com/vitalispopoff/DrozdekAnalysis/wiki/5.7-Nested-Recursion)
   * [9 Backtracking](https://github.com/vitalispopoff/DrozdekAnalysis/wiki/5.9-Backtracking)
+
+[6. Binary Trees]
