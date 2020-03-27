@@ -9,6 +9,7 @@
     * [Class Elements]
     * [Generic Classes]
     * [Arrays](https://github.com/vitalispopoff/DrozdekAnalysis/wiki/2.1.3-Arrays)
+    * [Wrapper Classes](https://github.com/vitalispopoff/DrozdekAnalysis/wiki/2.1.4-Wrapper-Classes)
   * [2.2 Abstraction](https://github.com/vitalispopoff/DrozdekAnalysis/wiki/1.2.2-Abstraction)
   * [2.3 Inheritance]
   * [2.4 Polymorphism]
