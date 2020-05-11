@@ -14,7 +14,8 @@
   * [2.3 Inheritance]
   * [2.4 Polymorphism]
   * [2.5 Modularity]
-  8 [2.6 Reflection](https://github.com/vitalispopoff/DrozdekAnalysis/wiki/1.2.6-Reflection)
+  * [2.6 Reflection](https://github.com/vitalispopoff/DrozdekAnalysis/wiki/1.2.6-Reflection)
+  * [3. I/O]()
 
 [2. Complexity Analysis](https://github.com/vitalispopoff/DrozdekAnalysis/wiki/2.-Complexity-Analysis)
 
