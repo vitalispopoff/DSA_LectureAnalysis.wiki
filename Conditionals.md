@@ -2,8 +2,6 @@
 
 The source code : main / java / part_01 / chap_01 / [par_03_Conditionals](https://github.com/vitalispopoff/DrozdekAnalysis/tree/master/src/main/java/part_01/chap_01/par_03_Conditionals)
 
-***
-
 ## Basics.
 
 Conditionals are the core elements to the logic of the program.
