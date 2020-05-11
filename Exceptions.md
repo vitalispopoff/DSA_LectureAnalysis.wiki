@@ -1,7 +1,6 @@
+1.1.5 
+
 The source code : main / java / part_01 / chap_01 / [par_05_Exceptions](https://github.com/vitalispopoff/DrozdekAnalysis/tree/master/src/main/java/part_01/chap_01/par_05_Exceptions)
-
-***
-
 
 ## Basics
 
