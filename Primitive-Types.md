@@ -1,5 +1,7 @@
 The source code : main / java / part_01 / chap_01 / [par_01_PrimitiveTypes](https://github.com/vitalispopoff/DrozdekAnalysis/tree/master/src/main/java/part_01/chap_01/par_01_PrimitiveTypes)
 
+1.1.1 
+
 ***
 
 
