@@ -4,7 +4,7 @@
   * [1.2. Operators](https://github.com/vitalispopoff/DrozdekAnalysis/wiki/Operators)
   * [1.3 Conditionals](https://github.com/vitalispopoff/DrozdekAnalysis/wiki/Conditionals)
   * [1.4 Loops](https://github.com/vitalispopoff/DrozdekAnalysis/wiki/Loops)
-  * [1.5 Exceptions](https://github.com/vitalispopoff/DrozdekAnalysis/wiki/1.1.5-Exceptions)
+  * [1.5 Exceptions](https://github.com/vitalispopoff/DrozdekAnalysis/wiki/Exceptions)
   * [2.1 Encapsulation](https://github.com/vitalispopoff/DrozdekAnalysis/wiki/1.2.1-Encapsulation)
     * [Class Elements]
     * [Generic Classes]
