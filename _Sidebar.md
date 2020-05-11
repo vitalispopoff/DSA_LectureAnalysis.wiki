@@ -17,7 +17,7 @@
     * [2.5 Modularity]
     * [2.6 Reflection](https://github.com/vitalispopoff/DrozdekAnalysis/wiki/1.2.6-Reflection)
   * [3. Inputs and Outputs]()
-  * [4. Pointers]()
+  * [4. Pointers](https://github.com/vitalispopoff/DrozdekAnalysis/wiki/Pointers)
   * [5. Vectors]()
   * [6. Data structures]()
 
