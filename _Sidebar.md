@@ -1,12 +1,12 @@
 [1. Object-Oriented Programming](https://github.com/vitalispopoff/DrozdekAnalysis/wiki/1.-Object-Oriented-Programming)
 
-  * 1. Basic langauge structures
+  * [1. Basic langauge structures]()
     * [1.1. Primitive Types](https://github.com/vitalispopoff/DrozdekAnalysis/wiki/Primitive-Types)
     * [1.2. Operators](https://github.com/vitalispopoff/DrozdekAnalysis/wiki/Operators)
     * [1.3 Conditionals](https://github.com/vitalispopoff/DrozdekAnalysis/wiki/Conditionals)
     * [1.4 Loops](https://github.com/vitalispopoff/DrozdekAnalysis/wiki/Loops)
     * [1.5 Exceptions](https://github.com/vitalispopoff/DrozdekAnalysis/wiki/Exceptions)
-  * 2. O.O.P. paradigm implementations (?)
+  * [2. O.O.P. paradigm implementations (?)]()
     * [2.1 Encapsulation](https://github.com/vitalispopoff/DrozdekAnalysis/wiki/Encapsulation)
       * [Class Elements]
       * [Generic Classes]
@@ -17,10 +17,10 @@
     * [2.4 Polymorphism]
     * [2.5 Modularity]
     * [2.6 Reflection](https://github.com/vitalispopoff/DrozdekAnalysis/wiki/1.2.6-Reflection)
-  * 3. Inputs and Outputs
-  * 4. Pointers
-  * 5. Vectors
-  * 6. Data structures
+  * [3. Inputs and Outputs]()
+  * [4. Pointers]()
+  * [5. Vectors]()
+  * [6. Data structures]()
 
 [2. Complexity Analysis](https://github.com/vitalispopoff/DrozdekAnalysis/wiki/2.-Complexity-Analysis)
 
