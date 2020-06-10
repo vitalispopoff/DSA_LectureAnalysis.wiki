@@ -16,6 +16,7 @@
     * [2.4 Polymorphism]
     * [2.5 Modularity]
     * [2.6 Reflection](https://github.com/vitalispopoff/DrozdekAnalysis/wiki/1.2.6-Reflection)
+    * [2.7 Composition, and Aggregation] (https://github.com/vitalispopoff/DrozdekAnalysis/wiki/1.2.7-Composition-and-Aggregation)
   * [3. Inputs and Outputs]()
   * [4. Pointers](https://github.com/vitalispopoff/DrozdekAnalysis/wiki/Pointers)
   * [5. Vectors]()
