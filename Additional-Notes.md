@@ -48,13 +48,9 @@ Also worth noting is that the `parameter-list` is formatted like:
 
 ## Association
 
-Association represents the ability of one instance to send a message to another instance. This is typically implemented with a pointer or reference instance variable, although it might also be implemented as a method argument, or the creation of a local variable.
+Association represents the ability of one instance to send a message to another instance. This is typically implemented with a pointer or reference instance variable, although it might also be implemented as a method argument, or the creation of a local variable. [1]
 
-[1]
-
-This ability to communicate is not necessarily implemented by methods, it might be achieved by the referencing one object as a field of anoter. This means, that - at least in Java - the distinction between association and aggregation is a matter of context rather, than strict rule.
-
-[2]:4.2
+This ability to communicate is not necessarily implemented by methods, it might be achieved by the referencing one object as a field of anoter. This means, that - at least in Java - the distinction between association and aggregation is a matter of context rather, than strict rule. [2]:4.2
 
 ### Unidirectional associations
 
