@@ -1,5 +1,24 @@
 # UML
 
+## Classes
+
+Boxed and divided into three vertically oredered sections:
+
+* name
+* fields (parameters)
+* methods (interface)
+
+### syntax of the fields
+`visibility name: type multiplicity = default {property-string}`
+where
+
+* visibility is the access modifier
+* **name** (mandatory)
+* type
+* multiplicity number of elements (read the **Unidirectional associations**),
+* default - a default value of the field if there is defined any,
+* {property-string} - additional properties if there are any, I guess the "final" modifier goes right here
+
 ## Connections
 
 ### Unidirectional associations
