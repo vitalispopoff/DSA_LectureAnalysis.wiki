@@ -97,6 +97,8 @@ It is represented by a dashed line connecting both classes with an arrow at the 
 
 ## Aggregation and Composition
 
+Both depict a relation of possesion one class object by another. Posession means, that the slave object is a feature, a field of a mastering one. The persistence, and strentgh of the relation is the distiction criterion.
+
 ### Aggregation
 
 Aggregation [...] is the typical whole/part relationship. This is exactly the same as an association with the exception that instances cannot have cyclic aggregation relationships (i.e. a part cannot contain its whole).
