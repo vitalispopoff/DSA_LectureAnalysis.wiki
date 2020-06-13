@@ -57,6 +57,8 @@ This ability to communicate is not necessarily implemented by methods, it might 
 
 ### Unidirectional associations
 
+[https://github.com/vitalispopoff/DrozdekAnalysis/blob/master/src/wiki/_Home/uml/class_02.png](unidirectional association scheme)
+
 An association is a solid line beetween two classes, directed from the source to the target. The name of the property goes (together with its multiplicity) at the targed end of the line.
 The target end of the association line **links to the class that is the type of the property**
 
@@ -75,11 +77,15 @@ In case of as single value - assume an upper bound delivered.
 
 ### Bidirectional associations
 
+[https://github.com/vitalispopoff/DrozdekAnalysis/blob/master/src/wiki/_Home/uml/class_03.png](bidirectional association scheme)
+
 The same connection line may have two arrows translating into a bidirectional association, in which both classes are the sources of the respective parts of the association.
 
 There's a hook, as the association refers to a method, so there seems a particular one responsible for servcing the bidirectional association would have to deliver the operations to both sides as sources, and targets.
 
 As Fowler points out - this solution breaks the encapsulation on the target side.
+
+![bidirectional association scheme w/ method indictaion](https://github.com/vitalispopoff/DrozdekAnalysis/blob/master/src/wiki/_Home/uml/class_03a.png)
 
 Such a method however is still in one of the classes, and this detail is presented by a black arrow head pointing towards the target, instead two arrows at the opossite ends of the line, I suppose (this is assumed from the [1]>p.42>Fig.3.5.
 
