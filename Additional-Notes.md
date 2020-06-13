@@ -1,5 +1,14 @@
 # UML
 
+## General rules of thumb 
+
+With conceptual models, you shouldn't use operations to specify the interface of a class. Instead, use them to indicate the principal responsibilities of that class(...)"
+
+It seems like an idea to focus on the methods which change the observable state (i.e. the state observable from outside the class) rather than those reporting it.
+
+"A common convension is to try to write operations so that modifiers do not return a value; that way you can rely on the fact that operations that return a velue are queries. Meyer refers to this as the Command-Query separation principle. It's sometimes awkward to do this all the time, but you should do it as much as you can."
+[1] p.45
+
 ## Classes
 
 Boxed and divided into three vertically oredered sections:
@@ -63,6 +72,8 @@ There's a hook, as the association refers to a method, so there seems a particul
 As Fowler points out - this solution breaks the encapsulation on the target side.
 
 Such a method however is still in one of the classes, and this detail is presented by a black arrow head pointing towards the target, instead two arrows at the opossite ends of the line, I suppose (this is assumed from the [1]: p.42 Fig.3.5.
+
+
 
 
 
