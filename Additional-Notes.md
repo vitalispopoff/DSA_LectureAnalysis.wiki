@@ -7,7 +7,8 @@ With conceptual models, you shouldn't use operations to specify the interface of
 It seems like an idea to focus on the methods which change the observable state (i.e. the state observable from outside the class) rather than those reporting it.
 
 "A common convension is to try to write operations so that modifiers do not return a value; that way you can rely on the fact that operations that return a velue are queries. Meyer refers to this as the Command-Query separation principle. It's sometimes awkward to do this all the time, but you should do it as much as you can."
-[1] p.45
+
+[1]:p.45
 
 # Classes
 
@@ -47,9 +48,13 @@ Also worth noting is that the `parameter-list` is formatted like:
 
 ## Association
 
-Association represents the ability of one instance to send a message to another instance. This is typically implemented with a pointer or reference instance variable, although it might also be implemented as a method argument, or the creation of a local variable.[1]
+Association represents the ability of one instance to send a message to another instance. This is typically implemented with a pointer or reference instance variable, although it might also be implemented as a method argument, or the creation of a local variable.
 
-This ability to communicate is not necessarily implemented by methods, it might be achieved by the referencing one object as a field of anoter. This means, that - at least in Java - the distinction between association and aggregation is a matter of context rather, than strict rule.[2]:4.2
+[1]
+
+This ability to communicate is not necessarily implemented by methods, it might be achieved by the referencing one object as a field of anoter. This means, that - at least in Java - the distinction between association and aggregation is a matter of context rather, than strict rule.
+
+[2]:4.2
 
 ### Unidirectional associations
 
