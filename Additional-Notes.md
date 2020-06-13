@@ -47,7 +47,9 @@ Also worth noting is that the `parameter-list` is formatted like:
 
 ## Association
 
-Association represents the ability of one instance to send a message to another instance. This is typically implemented with a pointer or reference instance variable, although it might also be implemented as a method argument, or the creation of a local variable.
+Association represents the ability of one instance to send a message to another instance. This is typically implemented with a pointer or reference instance variable, although it might also be implemented as a method argument, or the creation of a local variable.[1]
+
+This ability to communicate is not necessarily implemented by methods, it might be achieved by the referencing one object as a field of anoter. This means, that - at least in Java - the distinction between association and aggregation is a matter of context rather, than strict rule.[2]:4.2
 
 ### Unidirectional associations
 
@@ -75,7 +77,7 @@ There's a hook, as the association refers to a method, so there seems a particul
 
 As Fowler points out - this solution breaks the encapsulation on the target side.
 
-Such a method however is still in one of the classes, and this detail is presented by a black arrow head pointing towards the target, instead two arrows at the opossite ends of the line, I suppose (this is assumed from the [1]: p.42 Fig.3.5.
+Such a method however is still in one of the classes, and this detail is presented by a black arrow head pointing towards the target, instead two arrows at the opossite ends of the line, I suppose (this is assumed from the [1]:p.42 Fig.3.5.
 
 ## Dependency
 
@@ -101,7 +103,8 @@ It's represented the same way as aggregation except for the diamond color: in co
 
 ## Sources
 
-[1] MFowler, UML Distilled
+[1] MFowler, _UML Distilled_
+[2] Baeldung, [_Composition, Aggregation, and Association in Java_](https://www.baeldung.com/java-composition-aggregation-association)
 
 
 
