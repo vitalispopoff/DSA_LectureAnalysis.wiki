@@ -9,7 +9,7 @@ It seems like an idea to focus on the methods which change the observable state 
 "A common convension is to try to write operations so that modifiers do not return a value; that way you can rely on the fact that operations that return a velue are queries. Meyer refers to this as the Command-Query separation principle. It's sometimes awkward to do this all the time, but you should do it as much as you can."
 [1] p.45
 
-## Classes
+# Classes
 
 Boxed and divided into three vertically oredered sections:
 
@@ -17,7 +17,7 @@ Boxed and divided into three vertically oredered sections:
 * fields (parameters)
 * methods (interface)
 
-### syntax of the fields
+## syntax of the fields
 `visibility name: type multiplicity = default {property-string}`
 where
 
@@ -28,7 +28,7 @@ where
 * default - a default value of the field if there is defined any,
 * property-string - additional properties if there are any, I guess the "final" modifier goes right here
 
-### syntax of the methods
+## syntax of the methods
 `visibility name (parameter-list) : return-type {property-string}
 
 where
@@ -43,7 +43,11 @@ Also worth noting is that the `parameter-list` is formatted like:
 
 `name : type`
 
-## Connections
+# Connections
+
+## Association
+
+Association represents the ability of one instance to send a message to another instance. This is typically implemented with a pointer or reference instance variable, although it might also be implemented as a method argument, or the creation of a local variable.
 
 ### Unidirectional associations
 
@@ -73,12 +77,26 @@ As Fowler points out - this solution breaks the encapsulation on the target side
 
 Such a method however is still in one of the classes, and this detail is presented by a black arrow head pointing towards the target, instead two arrows at the opossite ends of the line, I suppose (this is assumed from the [1]: p.42 Fig.3.5.
 
+## Dependency
 
+Relation between two elements in which changes of one results in changes of the other.
 
+It is represented by a dashed line connecting both classes with an arrow at the dependent class end, and pointing towards it.
 
+## Aggregation and Composition
 
+### Aggregation
 
+Aggregation [...] is the typical whole/part relationship. This is exactly the same as an association with the exception that instances cannot have cyclic aggregation relationships (i.e. a part cannot contain its whole).
 
+Represented by a line with a white diamond on the primary class end, and the the arrow on the secondary class end pointing additionally at it.
+
+### Composition
+
+Composition [...] is exactly like Aggregation except that the lifetime of the 'part' is controlled by the 'whole'. This control may be direct or transitive. That is, the 'whole' may take direct responsibility for creating or destroying the 'part', or it may accept an already created part, and later pass it on to some other whole that assumes responsibility for it.
+
+More defined relation: the primary class has field(s) that reference(s) to the secondary class.
+It's represented the same way as aggregation except for the diamond color: in composition scheme it's black.
 
 
 ## Sources
