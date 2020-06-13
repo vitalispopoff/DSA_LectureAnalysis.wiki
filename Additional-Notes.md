@@ -1,6 +1,6 @@
-## UML
+# UML
 
-### Connections
+## Connections
 
 ### Unidirectional associations
 
@@ -28,7 +28,7 @@ There's a hook, as the association refers to a method, so there seems a particul
 
 As Fowler points out - this solution breaks the encapsulation on the target side.
 
-Such a method however is still in one of the classes, and this detail is presented by a black arrow head pointing towards the target.
+Such a method however is still in one of the classes, and this detail is presented by a black arrow head pointing towards the target, instead two arrows at the opossite ends of the line, I suppose (this is assumed from the [1]: p.42 Fig.3.5.
 
 
 
@@ -36,9 +36,9 @@ Such a method however is still in one of the classes, and this detail is present
 
 
 
-### Sources. 
+## Sources
 
-* MFowler, UML Distilled
+[1] MFowler, UML Distilled
 
 
 
