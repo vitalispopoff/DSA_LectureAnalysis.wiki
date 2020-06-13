@@ -93,6 +93,8 @@ Such a method however is still in one of the classes, and this detail is present
 
 Relation between two elements in which changes of one results in changes of the other.
 
+![Dependency scheme](https://github.com/vitalispopoff/DrozdekAnalysis/blob/master/src/wiki/_Home/uml/class_04.png)
+
 It is represented by a dashed line connecting both classes with an arrow at the dependent class end, and pointing towards it.
 
 ## Aggregation and Composition
