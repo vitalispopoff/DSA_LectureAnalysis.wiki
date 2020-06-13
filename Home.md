@@ -12,3 +12,9 @@ The list below contains a few of the additional sources considered worth writing
 * [JDK Release Notes](https://www.oracle.com/technetwork/java/javase/jdk-relnotes-index-2162236.html)
 * [Java Platform SE 8 Documentation](https://docs.oracle.com/javase/8/docs/index.html)
 * [The Java Language SpecificationJava SE 8 Edition, J. Gosling, B. Joy, G. Steele, G. Bracha, A. Buckley]
+
+## [Additional Notes](https://github.com/vitalispopoff/DrozdekAnalysis/wiki/Additional-Notes)
+
+This is the "others" section. Whether You've ever worked as an analyst, You know, don't You? 
+
+All the others: go to the garage and take a look at Your shame-closet of all the junk You just can't throw out. Welcome to this place.
