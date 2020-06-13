@@ -17,7 +17,22 @@ where
 * type
 * multiplicity number of elements (read the **Unidirectional associations**),
 * default - a default value of the field if there is defined any,
-* {property-string} - additional properties if there are any, I guess the "final" modifier goes right here
+* property-string - additional properties if there are any, I guess the "final" modifier goes right here
+
+### syntax of the methods
+`visibility name (parameter-list) : return-type {property-string}
+
+where
+
+* visibility - an access modifier 
+* name
+* parameter-list - list of input data parameters (**types only, or types w/ names ?**)
+* return-type - type of an output data (**what if `void` ?**)
+* property-string - just like above : additional infos
+
+Also worth noting is that the `parameter-list` is formatted like:
+
+`name : type`
 
 ## Connections
 
