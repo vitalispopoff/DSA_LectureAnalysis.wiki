@@ -1,3 +1,6 @@
+
+[0. General Gibberish](https://github.com/vitalispopoff/DrozdekAnalysis/wiki/0.-General-Giberrish)
+
 [1. Object-Oriented Programming](https://github.com/vitalispopoff/DrozdekAnalysis/wiki/1.-Object-Oriented-Programming)
   * [1. Basic langauge structures]()
     * [1.1. Primitive Types](https://github.com/vitalispopoff/DrozdekAnalysis/wiki/Primitive-Types)
