@@ -17,6 +17,8 @@ Boxed and divided into three vertically oredered sections:
 * fields (parameters)
 * methods (interface)
 
+![Class scheme](https://github.com/vitalispopoff/DrozdekAnalysis/blob/master/src/wiki/_Home/uml/class_01.png)
+
 ## syntax of the fields
 `visibility name: type multiplicity = default {property-string}`
 where
