@@ -57,7 +57,7 @@ This ability to communicate is not necessarily implemented by methods, it might 
 
 ### Unidirectional associations
 
-[https://github.com/vitalispopoff/DrozdekAnalysis/blob/master/src/wiki/_Home/uml/class_02.png](unidirectional association scheme)
+![unidirectional association scheme](https://github.com/vitalispopoff/DrozdekAnalysis/blob/master/src/wiki/_Home/uml/class_02.png)
 
 An association is a solid line beetween two classes, directed from the source to the target. The name of the property goes (together with its multiplicity) at the targed end of the line.
 The target end of the association line **links to the class that is the type of the property**
@@ -77,7 +77,7 @@ In case of as single value - assume an upper bound delivered.
 
 ### Bidirectional associations
 
-[https://github.com/vitalispopoff/DrozdekAnalysis/blob/master/src/wiki/_Home/uml/class_03.png](bidirectional association scheme)
+![bidirectional association scheme](https://github.com/vitalispopoff/DrozdekAnalysis/blob/master/src/wiki/_Home/uml/class_03.png)
 
 The same connection line may have two arrows translating into a bidirectional association, in which both classes are the sources of the respective parts of the association.
 
