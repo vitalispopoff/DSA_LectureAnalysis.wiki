@@ -49,7 +49,7 @@ Also worth noting is that the `parameter-list` is formatted like:
 
 # Connections
 
-## Association
+# Association
 
 Association represents the ability of one instance to send a message to another instance. This is typically implemented with a pointer or reference instance variable, although it might also be implemented as a method argument, or the creation of a local variable. [1]
 
@@ -90,14 +90,6 @@ As Fowler points out - this solution breaks the encapsulation on the target side
 
 Such a method however is still in one of the classes, and this detail is presented by a black arrow head pointing towards the target, instead two arrows at the opossite ends of the line, I suppose (this is assumed from the [1]>p.42>Fig.3.5.
 
-## Dependency
-
-Relation between two elements in which changes of one results in changes of the other. It's pretty often equivaltent to a initialization calling ability, ie. the master object has an ability to call a slave object constructor.
-
-![Dependency scheme](https://github.com/vitalispopoff/DrozdekAnalysis/blob/master/src/wiki/_Home/uml/class_04.png)
-
-It is represented by a dashed line connecting both classes with an arrow at the dependent class end, and pointing towards it.
-
 ## Aggregation and Composition
 
 ![Aggregation and composition](https://github.com/vitalispopoff/DrozdekAnalysis/blob/master/src/wiki/_Home/uml/class_05.png)
@@ -116,6 +108,20 @@ Composition [...] is exactly like Aggregation except that the lifetime of the 'p
 
 More defined relation: the primary class has field(s) that reference(s) to the secondary class.
 It's represented the same way as aggregation except for the diamond color: in composition scheme it's black.
+
+# Dependency
+
+Relation between two elements in which changes of one results in changes of the other. It's pretty often equivaltent to a initialization calling ability, ie. the master object has an ability to call a slave object constructor.
+
+![Dependency scheme](https://github.com/vitalispopoff/DrozdekAnalysis/blob/master/src/wiki/_Home/uml/class_04.png)
+
+It is represented by a dashed line connecting both classes with an arrow at the dependent class end, and pointing towards it.
+
+# Inheritance
+
+## Extension
+
+## Implementation
 
 
 ## Sources
