@@ -78,6 +78,7 @@ In case of as single value - assume an upper bound delivered.
 ### Bidirectional associations
 
 ![bidirectional association scheme](https://github.com/vitalispopoff/DrozdekAnalysis/blob/master/src/wiki/_Home/uml/class_03.png)
+![bidirectional association scheme w/ method indictaion](https://github.com/vitalispopoff/DrozdekAnalysis/blob/master/src/wiki/_Home/uml/class_03a.png)
 
 The same connection line may have two arrows translating into a bidirectional association, in which both classes are the sources of the respective parts of the association.
 
@@ -85,13 +86,13 @@ There's a hook, as the association refers to a method, so there seems a particul
 
 As Fowler points out - this solution breaks the encapsulation on the target side.
 
-![bidirectional association scheme w/ method indictaion](https://github.com/vitalispopoff/DrozdekAnalysis/blob/master/src/wiki/_Home/uml/class_03a.png)
+![bidirectional association scheme w/ method indictaion](https://github.com/vitalispopoff/DrozdekAnalysis/blob/master/src/wiki/_Home/uml/class_03b.png)
 
 Such a method however is still in one of the classes, and this detail is presented by a black arrow head pointing towards the target, instead two arrows at the opossite ends of the line, I suppose (this is assumed from the [1]>p.42>Fig.3.5.
 
 ## Dependency
 
-Relation between two elements in which changes of one results in changes of the other.
+Relation between two elements in which changes of one results in changes of the other. It's pretty often equivaltent to a initialization calling ability, ie. the master object has an ability to call a slave object constructor.
 
 ![Dependency scheme](https://github.com/vitalispopoff/DrozdekAnalysis/blob/master/src/wiki/_Home/uml/class_04.png)
 
