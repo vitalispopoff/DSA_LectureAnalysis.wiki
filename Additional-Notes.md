@@ -121,7 +121,11 @@ It is represented by a dashed line connecting both classes with an arrow at the 
 
 ## Extension
 
+![Extension scheme](https://github.com/vitalispopoff/DrozdekAnalysis/blob/master/src/wiki/_Home/uml/class_04b.png)
+
 ## Implementation
+
+![Implementation scheme](https://github.com/vitalispopoff/DrozdekAnalysis/blob/master/src/wiki/_Home/uml/class_04a.png)
 
 
 ## Sources
