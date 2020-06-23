@@ -113,6 +113,8 @@ It's represented the same way as aggregation except for the diamond color: in co
 
 Relation between two elements in which changes of one results in changes of the other. It's pretty often equivaltent to a initialization calling ability, ie. the master object has an ability to call a slave object constructor.
 
+
+
 ![Dependency scheme](https://github.com/vitalispopoff/DrozdekAnalysis/blob/master/src/wiki/_Home/uml/class_04.png)
 
 It is represented by a dashed line connecting both classes with an arrow at the dependent class end, and pointing towards it.
@@ -132,6 +134,7 @@ It is represented by a dashed line connecting both classes with an arrow at the 
 
 [1] MFowler, _UML Distilled_
 [2] Baeldung, [_Composition, Aggregation, and Association in Java_](https://www.baeldung.com/java-composition-aggregation-association)
+[3] MFowler, [Dependency And Association](https://web.archive.org/web/20200116040110/https://martinfowler.com/bliki/DependencyAndAssociation.html)
 
 
 
