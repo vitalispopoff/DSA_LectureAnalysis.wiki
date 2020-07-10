@@ -42,3 +42,13 @@ In the example, the last declaration is base on the ternary operator to prevent 
 
 # Foreach
 
+This one is a bit more sophisticated version of the `for` loop. It automatically iterates through a particular data structure.
+
+```
+char[] characters = {65,66,67,68};
+
+for(char c : characters) System.out.println(i);
+```
+
+Foreach is available only to the classes implementing the `Iterable` interface
+
