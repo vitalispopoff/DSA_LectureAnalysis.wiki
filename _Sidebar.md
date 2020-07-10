@@ -11,7 +11,7 @@
   * [2. O.O.P. paradigm implementations (?)]()
     * [2.1 Encapsulation](https://github.com/vitalispopoff/DrozdekAnalysis/wiki/Encapsulation)
       * [Class Elements]
-      * [Generic Classes]
+      * [Generic Classes](https://github.com/vitalispopoff/DSA_LectureAnalysis/wiki/Generic-classes)
       * [Arrays](https://github.com/vitalispopoff/DrozdekAnalysis/wiki/2.1.3-Arrays)
       * [Wrapper Classes](https://github.com/vitalispopoff/DrozdekAnalysis/wiki/2.1.4-Wrapper-Classes)
     * [2.2 Abstraction](https://github.com/vitalispopoff/DrozdekAnalysis/wiki/1.2.2-Abstraction)
