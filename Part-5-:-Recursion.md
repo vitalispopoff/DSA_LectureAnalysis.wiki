@@ -38,3 +38,9 @@ The iteration implementation utilizes on ArrayList<Integer> to store consecutive
 The idea may be used to revive the recursion implementation, which would rather refer to the once calculated and stored results instead of countless repeating of the calculations.
 
 The source code: [Fibonacci](https://github.com/vitalispopoff/DrozdekAnalysis/blob/master/src/main/java/part_05/chap_07_nestedRecursion/Fibonacci.java)
+
+The approach presented in this implementation was originally proposed by Richard Bellman (in 1950's) and is called [dynamic programming](https://en.wikipedia.org/wiki/Dynamic_programming).
+
+The main idea behind it is to define a complex problem in terms of overlapping of its sub-problems, and whether this being a case, then memorizing the solutions to those sub-problems rather, than resolving them all over again.
+
+The Fibonnaci recursion algorithm is indeed an exemplar of the type.
