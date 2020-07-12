@@ -12,6 +12,7 @@ The list below contains a few of the additional sources considered worth writing
 * [JDK Release Notes](https://www.oracle.com/technetwork/java/javase/jdk-relnotes-index-2162236.html)
 * [Java Platform SE 8 Documentation](https://docs.oracle.com/javase/8/docs/index.html)
 * [The Java Language SpecificationJava SE 8 Edition, J. Gosling, B. Joy, G. Steele, G. Bracha, A. Buckley]
+* [stack, heap, and jvm](https://www.kdgregory.com/index.php?page=java.refobj)
 
 ## [Additional Notes](https://github.com/vitalispopoff/DrozdekAnalysis/wiki/Additional-Notes)
 
