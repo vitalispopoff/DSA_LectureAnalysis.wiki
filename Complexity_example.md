@@ -27,4 +27,6 @@ Let's take a unidirectional linked list : going twice in the same direction give
 
 while going back and forth forces us to make a second iteration ~ 0.5(n + n^2) times, because each time in order to get to the next one-but-last element we've got to go along the line of references that make the list.
 
-So from 2n, to (2n)-1 , to 0.5(n+n^2)... 
+So from 2n, to (2n)-1 , to 0.5(n+n^2)... just because of two seemingly insignificant decissions.
+
+
