@@ -29,4 +29,4 @@ while going back and forth forces us to make a second iteration ~ 0.5(n + n^2) t
 
 So from 2n, to (2n)-1 , to 0.5(n+n^2)... just because of two seemingly insignificant decissions.
 
-
+[Back to the complexity analysis main theme.](https://github.com/vitalispopoff/DSA_LectureAnalysis/wiki/2.-Complexity-Analysis)
